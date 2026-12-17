@@ -1,0 +1,1932 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Bespoke Corner | Luxury Tailoring in Business Bay, Dubai — Redesign Concept</title>
+  <meta name="description" content="Bespoke suits, tuxedos, women's tailoring, and traditional dress cut by hand in Business Bay, Dubai. Book a 24/7 showroom or home/office fitting and shortlist Loro Piana, Zegna & Scabal fabrics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Noto+Serif+Display:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            night: '#0f0b09',
+            cocoa: '#221812',
+            umber: '#3e2a1d',
+            walnut: '#4a3324',
+            bone: '#f3eee7',
+            stone: '#d8cdbe',
+            ash: '#8f8275',
+            gold: '#a98c5b',
+            camel: '#b48a5e',
+          },
+          fontFamily: {
+            serif: ['"Noto Serif Display"', 'Didot', 'Georgia', 'serif'],
+            sans: ['"Jost"', 'Futura', '"Avenir Next"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --night: #0f0b09;
+      --cocoa: #221812;
+      --umber: #3e2a1d;
+      --walnut: #4a3324;
+      --bone: #f3eee7;
+      --stone: #d8cdbe;
+      --ash: #8f8275;
+      --gold: #a98c5b;
+      --camel: #b48a5e;
+      --line: rgba(216, 205, 190, 0.16);
+    }
+    body {
+      background-color: var(--night);
+      color: var(--bone);
+      font-family: "Jost", system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+    .hairline {
+      border-color: var(--line);
+    }
+    .glass-nav {
+      background: rgba(15, 11, 9, 0.86);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .hero-gradient {
+      background:
+        linear-gradient(96deg, rgba(15,11,9,0.92) 0%, rgba(15,11,9,0.72) 44%, rgba(15,11,9,0.22) 100%),
+        linear-gradient(180deg, rgba(15,11,9,0.55) 0%, rgba(15,11,9,0.18) 42%, rgba(15,11,9,0.94) 100%);
+    }
+    @keyframes kenBurns {
+      0% { transform: scale(1.0); }
+      50% { transform: scale(1.07); }
+      100% { transform: scale(1.0); }
+    }
+    .hero-ken-burns {
+      animation: kenBurns 22s ease-in-out infinite;
+      will-change: transform;
+    }
+    @keyframes heroReveal {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero-stagger-1 { animation: heroReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both; }
+    .hero-stagger-2 { animation: heroReveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.18s both; }
+    .hero-stagger-3 { animation: heroReveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.32s both; }
+    .hero-stagger-4 { animation: heroReveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.46s both; }
+    .hero-stagger-5 { animation: heroReveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.60s both; }
+
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .btn-luxury {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-luxury::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      transform: translateX(-120%);
+      background: linear-gradient(105deg, transparent 25%, rgba(255,255,255,0.28) 50%, transparent 75%);
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-luxury:hover::after {
+      transform: translateX(120%);
+    }
+    .luxury-card {
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.45s ease;
+    }
+    .luxury-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(169, 140, 91, 0.35);
+    }
+    @keyframes badgePop {
+      0% { transform: scale(1); }
+      45% { transform: scale(1.32); }
+      100% { transform: scale(1); }
+    }
+    .badge-pop {
+      animation: badgePop 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 34s linear infinite;
+    }
+    .marquee-wrap:hover .marquee-track {
+      animation-play-state: paused;
+    }
+    .marquee-mask {
+      mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+    }
+    @keyframes panelFade {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .panel-animate {
+      animation: panelFade 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-ken-burns, .marquee-track, .hero-stagger-1, .hero-stagger-2, .hero-stagger-3, .hero-stagger-4, .hero-stagger-5 {
+        animation: none !important;
+      }
+      .reveal-item {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+    .card-gradient {
+      background: linear-gradient(180deg, rgba(15,11,9,0.05) 0%, rgba(15,11,9,0.88) 100%);
+    }
+    .gold-ring {
+      box-shadow: 0 0 0 1px rgba(169, 140, 91, 0.45);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .swatch-img {
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .group:hover .swatch-img {
+      transform: scale(1.06);
+    }
+    input[type="date"]::-webkit-calendar-picker-indicator {
+      filter: invert(0.85) sepia(0.2) saturate(1.2);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold/30 selection:text-bone">
+  <!-- Gold Scroll Progress Bar -->
+  <div class="fixed top-0 left-0 right-0 z-50 h-[2px] bg-transparent pointer-events-none">
+    <div id="scroll-progress-bar" class="h-full w-0 bg-gradient-to-r from-gold via-camel to-bone/80 transition-[width] duration-75"></div>
+  </div>
+
+  <!-- Top Utility Bar -->
+  <div class="bg-cocoa border-b hairline text-[11px] tracking-[0.18em] uppercase text-stone/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-4 truncate">
+        <span class="text-gold">Business Bay · Dubai</span>
+        <span class="hidden sm:inline text-ash">|</span>
+        <span class="hidden sm:inline">Sat – Thu 11:00 – 20:00 · Fri Closed</span>
+      </div>
+      <div class="flex items-center gap-4 shrink-0">
+        <span class="hidden md:inline text-ash">4.9 ★ (81 Google Reviews)</span>
+        <a href="tel:+971521205371" class="hover:text-gold transition-colors">052 120 5371</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 glass-nav border-b hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 shrink-0 group">
+        <img
+          src="https://bespokecorner.ae/assets/brand/tbc-logo-gold.svg"
+          alt="The Bespoke Corner"
+          class="h-8 w-auto"
+          onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+        />
+        <span class="hidden font-serif text-lg tracking-wider text-gold">THE BESPOKE CORNER</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-7 text-[11px] tracking-[0.16em] uppercase text-stone whitespace-nowrap">
+        <a href="#booking" class="hover:text-gold transition-colors">Booking</a>
+        <a href="#fabrics" class="hover:text-gold transition-colors">Fabrics</a>
+        <a href="#funnels" class="hover:text-gold transition-colors">Corporate &amp; Weddings</a>
+        <a href="#catalog" class="hover:text-gold transition-colors">Catalog</a>
+        <a href="#craft" class="hover:text-gold transition-colors">Craft</a>
+        <a href="#reviews" class="hover:text-gold transition-colors">Reviews</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <!-- Swatch Bag Button -->
+        <button
+          id="open-swatch-drawer-btn"
+          type="button"
+          class="relative inline-flex items-center gap-2 px-3 sm:px-4 py-2.5 border hairline bg-cocoa/80 hover:border-gold/60 text-[11px] tracking-[0.14em] uppercase text-bone whitespace-nowrap shrink-0 transition-colors"
+          aria-label="Open Fabric Swatch Bag"
+        >
+          <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 6h15l-1.5 9h-12zM6 6L5 3H2m7 16a1 1 0 11-2 0 1 1 0 012 0zm9 0a1 1 0 11-2 0 1 1 0 012 0z" />
+          </svg>
+          <span class="hidden sm:inline">Swatch Bag</span>
+          <span id="nav-swatch-count" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-[11px] font-medium bg-gold text-night rounded-full">0</span>
+        </button>
+
+        <!-- Primary CTA -->
+        <a
+          href="#booking"
+          class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 bg-gold hover:bg-camel text-night text-[11px] font-medium tracking-[0.16em] uppercase whitespace-nowrap shrink-0 transition-colors"
+        >
+          <span>Book Fitting</span>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="lg:hidden p-2.5 border hairline text-stone hover:text-gold transition-colors"
+          aria-label="Toggle Menu"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-cocoa border-t hairline px-6 py-5 space-y-3 text-xs tracking-[0.18em] uppercase text-stone">
+      <a href="#booking" class="block py-1.5 hover:text-gold">24/7 Online Booking</a>
+      <a href="#fabrics" class="block py-1.5 hover:text-gold">Fabric Shortlist (3,000+ Mills)</a>
+      <a href="#funnels" class="block py-1.5 hover:text-gold">Corporate &amp; Wedding Funnels</a>
+      <a href="#catalog" class="block py-1.5 hover:text-gold">The Catalog</a>
+      <a href="#craft" class="block py-1.5 hover:text-gold">How It Works</a>
+      <a href="#reviews" class="block py-1.5 hover:text-gold">Google Reviews</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative min-h-[88vh] flex items-end pb-14 pt-28 sm:pb-20 overflow-hidden bg-[radial-gradient(ellipse_at_top_right,_#3e2a1d_0%,_#1a120d_45%,_#0f0b09_100%)]">
+    <img
+      src="https://bespokecorner.ae/assets/_r/img/hero-1600.webp"
+      alt="Clients of The Bespoke Corner in tailored suits in a walnut-panelled showroom"
+      class="hero-ken-burns absolute inset-0 w-full h-full object-cover object-center"
+      onerror="this.style.display='none'"
+    />
+    <div class="absolute inset-0 hero-gradient"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div class="max-w-3xl">
+        <p class="hero-stagger-1 text-xs tracking-[0.26em] uppercase text-gold mb-4">
+          Damac Majestine Tower · Business Bay · Dubai
+        </p>
+        <h1 class="hero-stagger-2 font-serif text-5xl sm:text-6xl lg:text-7xl font-light leading-[1.06] tracking-tight text-bone mb-6 drop-shadow-[0_2px_18px_rgba(15,11,9,0.7)]">
+          Bespoke tailoring in Dubai. <span class="italic text-stone">Made for one.</span>
+        </h1>
+        <p class="hero-stagger-3 text-base sm:text-lg text-stone/95 max-w-xl leading-relaxed mb-9 font-light drop-shadow-[0_1px_10px_rgba(15,11,9,0.65)]">
+          Full-canvas suits, tuxedos, women's tailoring, and traditional dress cut by hand in Business Bay. Reserve a showroom or home/office fitting in seconds—and pre-select your preferred Loro Piana, Zegna, or Scabal swatch books.
+        </p>
+
+        <div class="hero-stagger-4 flex flex-wrap items-center gap-3.5">
+          <a
+            href="#booking"
+            class="btn-luxury px-7 py-4 bg-gold hover:bg-camel text-night text-xs font-medium tracking-[0.18em] uppercase transition-colors"
+          >
+            Book Instant Fitting
+          </a>
+          <a
+            href="#fabrics"
+            class="px-7 py-4 border border-stone/45 hover:border-gold bg-night/60 backdrop-blur-sm text-bone text-xs tracking-[0.18em] uppercase transition-colors"
+          >
+            Build Fabric Shortlist
+          </a>
+          <a
+            href="#funnels"
+            class="px-6 py-4 text-xs tracking-[0.18em] uppercase text-stone hover:text-gold transition-colors underline underline-offset-8 decoration-gold/50"
+          >
+            Corporate &amp; Weddings →
+          </a>
+        </div>
+      </div>
+
+      <!-- Trust & Value Bar -->
+      <div class="hero-stagger-5 mt-14 pt-8 border-t hairline grid grid-cols-2 lg:grid-cols-4 gap-6 text-xs">
+        <div>
+          <p class="text-gold tracking-[0.2em] uppercase mb-1">24/7 Instant Booking</p>
+          <p class="text-stone/80">Showroom or Home/Office slots across Dubai</p>
+        </div>
+        <div>
+          <p class="text-gold tracking-[0.2em] uppercase mb-1">3,000+ Mill Fabrics</p>
+          <p class="text-stone/80">Loro Piana, Ermenegildo Zegna, Scabal &amp; more</p>
+        </div>
+        <div>
+          <p class="text-gold tracking-[0.2em] uppercase mb-1">Individual Paper Pattern</p>
+          <p class="text-stone/80">Hand-drawn, hand-cut, kept on file for reorders</p>
+        </div>
+        <div>
+          <p class="text-gold tracking-[0.2em] uppercase mb-1">4.9 ★ Google Rating</p>
+          <p class="text-stone/80">81 verified client reviews in Business Bay</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILLAR 1: 24/7 ONLINE FITTING BOOKING ENGINE -->
+  <section id="booking" class="py-20 sm:py-24 bg-cocoa/45 border-t hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div>
+          <p class="text-xs tracking-[0.24em] uppercase text-gold mb-3">01 · Instant 24/7 Scheduling</p>
+          <h2 class="font-serif text-3xl sm:text-5xl font-light text-bone">
+            Book a fitting. <span class="italic text-stone">Zero back-and-forth.</span>
+          </h2>
+        </div>
+        <p class="text-sm text-stone/80 max-w-md leading-relaxed">
+          Choose our Business Bay showroom or a complimentary home/office visit anywhere in Dubai. Your selected fabrics are automatically attached so our master tailor arrives prepared.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Interactive Booking Card -->
+        <div class="lg:col-span-8 bg-night border hairline p-6 sm:p-8">
+          <!-- Step 1: Location Mode Toggle -->
+          <div class="mb-7">
+            <label class="block text-[11px] tracking-[0.2em] uppercase text-ash mb-3">1. Choose Fitting Location</label>
+            <div class="grid sm:grid-cols-2 gap-3">
+              <button
+                type="button"
+                id="mode-showroom"
+                class="booking-mode-btn text-left p-4 border border-gold bg-umber/30 transition-all"
+                data-mode="showroom"
+              >
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-serif text-lg text-bone">Business Bay Showroom</span>
+                  <span class="text-[10px] tracking-[0.16em] uppercase px-2 py-0.5 bg-gold/20 text-gold">Atelier</span>
+                </div>
+                <p class="text-xs text-stone/75">Shop 4, Damac Majestine Tower · 3,000+ fabrics on display</p>
+              </button>
+
+              <button
+                type="button"
+                id="mode-home"
+                class="booking-mode-btn text-left p-4 border hairline bg-cocoa/30 hover:border-stone/40 transition-all"
+                data-mode="home"
+              >
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-serif text-lg text-bone">Home or Office Visit</span>
+                  <span class="text-[10px] tracking-[0.16em] uppercase px-2 py-0.5 bg-stone/10 text-stone">No Extra Charge</span>
+                </div>
+                <p class="text-xs text-stone/75">DIFC, Downtown, Marina, Palm &amp; all Dubai · We bring swatch books</p>
+              </button>
+            </div>
+          </div>
+
+          <!-- Area Selector (visible when Home/Office selected) -->
+          <div id="home-area-wrapper" class="hidden mb-7 p-4 bg-cocoa/50 border hairline">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="booking-area" class="block text-[11px] tracking-[0.18em] uppercase text-gold mb-2">Dubai / UAE Area</label>
+                <select id="booking-area" class="w-full bg-night border hairline px-3.5 py-2.5 text-sm text-bone focus:outline-none focus:border-gold">
+                  <option value="Business Bay (Within the hour)">Business Bay — Within the hour</option>
+                  <option value="DIFC (10–15 min)">DIFC — 10–15 min from showroom</option>
+                  <option value="Downtown Dubai (10–15 min)">Downtown Dubai — 10–15 min</option>
+                  <option value="Meydan & Nad Al Sheba (10–20 min)">Meydan &amp; Nad Al Sheba — 10–20 min</option>
+                  <option value="Jumeirah & Umm Suqeim (10–25 min)">Jumeirah &amp; Umm Suqeim — 10–25 min</option>
+                  <option value="Dubai Hills Estate (15–25 min)">Dubai Hills Estate — 15–25 min</option>
+                  <option value="Dubai Marina, JBR & JLT (20–30 min)">Dubai Marina, JBR &amp; JLT — 20–30 min</option>
+                  <option value="Palm Jumeirah (25–35 min)">Palm Jumeirah — 25–35 min</option>
+                  <option value="Emirates Hills, Meadows & Springs (25–35 min)">Emirates Hills, Meadows &amp; Springs — 25–35 min</option>
+                  <option value="Abu Dhabi / Saadiyat (By appointment)">Abu Dhabi / Yas &amp; Saadiyat — By appointment</option>
+                  <option value="Sharjah / Other Emirates (By appointment)">Sharjah / Other Emirates — By appointment</option>
+                </select>
+              </div>
+              <div>
+                <label for="booking-address" class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2">Tower / Villa / Office Name</label>
+                <input
+                  id="booking-address"
+                  type="text"
+                  placeholder="e.g. Index Tower DIFC, Office 1402"
+                  class="w-full bg-night border hairline px-3.5 py-2.5 text-sm text-bone placeholder:text-ash/70 focus:outline-none focus:border-gold"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2: Date Picker Strip (auto-disables Fridays) -->
+          <div class="mb-7">
+            <div class="flex items-center justify-between mb-3">
+              <label class="text-[11px] tracking-[0.2em] uppercase text-ash">2. Select Date <span class="text-gold">(Sat – Thu · Closed Fridays)</span></label>
+              <span id="selected-date-label" class="text-xs text-stone"></span>
+            </div>
+            <div id="date-strip" class="grid grid-cols-4 sm:grid-cols-7 gap-2"></div>
+          </div>
+
+          <!-- Step 3: Time Slot Grid -->
+          <div class="mb-7">
+            <label class="block text-[11px] tracking-[0.2em] uppercase text-ash mb-3">3. Select Time Slot (Dubai / GST)</label>
+            <div id="time-slots" class="grid grid-cols-3 sm:grid-cols-6 gap-2.5"></div>
+          </div>
+
+          <!-- Step 4: Garment & Client Details -->
+          <div class="grid sm:grid-cols-3 gap-4 mb-6">
+            <div>
+              <label for="booking-garment" class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2">Primary Garment</label>
+              <select id="booking-garment" class="w-full bg-cocoa/50 border hairline px-3.5 py-2.5 text-sm text-bone focus:outline-none focus:border-gold">
+                <option value="The Italian Suit">The Italian Suit</option>
+                <option value="The English Suit">The English Suit</option>
+                <option value="The Three-Piece Suit">The Three-Piece Suit</option>
+                <option value="The Tuxedo">The Tuxedo (Black Tie)</option>
+                <option value="The Linen Suit">The Linen Suit</option>
+                <option value="Bespoke Shirts">Bespoke Shirts</option>
+                <option value="Women's Pantsuit / Double-Breasted">Women's Pantsuit / Suit</option>
+                <option value="The Women's Tuxedo">The Women's Tuxedo</option>
+                <option value="The Bandhgala / Sherwani">The Bandhgala / Sherwani</option>
+                <option value="The Agbada / Kaftan">The Agbada / Kaftan</option>
+                <option value="Corporate / Team Fitting">Corporate / Team Fitting</option>
+                <option value="Bespoke Alterations">Bespoke Alterations</option>
+              </select>
+            </div>
+            <div>
+              <label for="booking-name" class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2">Your Name *</label>
+              <input
+                id="booking-name"
+                type="text"
+                placeholder="Full name"
+                class="w-full bg-cocoa/50 border hairline px-3.5 py-2.5 text-sm text-bone placeholder:text-ash/70 focus:outline-none focus:border-gold"
+              />
+            </div>
+            <div>
+              <label for="booking-phone" class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2">WhatsApp / Phone *</label>
+              <input
+                id="booking-phone"
+                type="tel"
+                placeholder="+971 50 000 0000"
+                class="w-full bg-cocoa/50 border hairline px-3.5 py-2.5 text-sm text-bone placeholder:text-ash/70 focus:outline-none focus:border-gold"
+              />
+            </div>
+          </div>
+
+          <!-- Attached Fabric Shortlist Preview -->
+          <div class="mb-7 p-4 bg-cocoa/40 border hairline">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-[11px] tracking-[0.18em] uppercase text-gold">Attached Fabric Swatch Books</span>
+              <a href="#fabrics" class="text-xs text-stone hover:text-gold underline underline-offset-4">+ Add / Edit Swatches</a>
+            </div>
+            <div id="booking-shortlist-chips" class="flex flex-wrap gap-2 text-xs text-stone/75">
+              <span>No fabrics shortlisted yet — browse below to pre-select Loro Piana, Zegna or Scabal swatch books.</span>
+            </div>
+          </div>
+
+          <div id="booking-error" class="hidden mb-4 p-3 border border-red-400/40 bg-red-950/40 text-xs text-red-200"></div>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <button
+              id="confirm-booking-btn"
+              type="button"
+              class="btn-luxury flex-1 px-6 py-4 bg-gold hover:bg-camel text-night text-xs font-medium tracking-[0.18em] uppercase transition-colors"
+            >
+              Confirm 24/7 Fitting Slot
+            </button>
+            <a
+              id="direct-wa-booking-btn"
+              href="https://wa.me/971521205371?text=Hello%2C%20I%E2%80%99d%20like%20to%20book%20a%20fitting.%20What%20times%20do%20you%20have%3F%20Thank%20you."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="px-6 py-4 border hairline hover:border-gold text-center text-xs tracking-[0.18em] uppercase text-stone hover:text-gold transition-colors"
+            >
+              Or Book via WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Live Booking Summary / Confirmation Panel -->
+        <div class="lg:col-span-4 space-y-5">
+          <div id="booking-summary-card" class="bg-night border hairline p-6">
+            <p class="text-[11px] tracking-[0.2em] uppercase text-gold mb-4">Live Appointment Summary</p>
+            <dl class="space-y-3 text-sm">
+              <div class="flex justify-between gap-4 pb-3 border-b hairline">
+                <dt class="text-ash">Format</dt>
+                <dd id="sum-mode" class="text-bone text-right font-medium">Business Bay Showroom</dd>
+              </div>
+              <div class="flex justify-between gap-4 pb-3 border-b hairline">
+                <dt class="text-ash">Date</dt>
+                <dd id="sum-date" class="text-bone text-right">—</dd>
+              </div>
+              <div class="flex justify-between gap-4 pb-3 border-b hairline">
+                <dt class="text-ash">Time</dt>
+                <dd id="sum-time" class="text-bone text-right">14:00 GST</dd>
+              </div>
+              <div class="flex justify-between gap-4 pb-3 border-b hairline">
+                <dt class="text-ash">Garment</dt>
+                <dd id="sum-garment" class="text-bone text-right">The Italian Suit</dd>
+              </div>
+              <div class="flex justify-between gap-4">
+                <dt class="text-ash">Swatch Books</dt>
+                <dd id="sum-swatches" class="text-gold text-right">0 selected</dd>
+              </div>
+            </dl>
+
+            <div class="mt-6 pt-5 border-t hairline text-xs text-stone/75 space-y-2">
+              <p class="flex items-start gap-2">
+                <span class="text-gold">✓</span>
+                <span>First consultation &amp; measurements take ~30 minutes.</span>
+              </p>
+              <p class="flex items-start gap-2">
+                <span class="text-gold">✓</span>
+                <span>Clear, itemised quote before anything is cut—zero obligation.</span>
+              </p>
+              <p class="flex items-start gap-2">
+                <span class="text-gold">✓</span>
+                <span>Home &amp; office visits anywhere in Dubai at no extra charge.</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Confirmation State (shown after submit) -->
+          <div id="booking-confirmed-card" class="hidden bg-umber/35 border border-gold p-6">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-[11px] tracking-[0.2em] uppercase text-gold">Slot Reserved</span>
+              <span id="conf-ref" class="font-mono text-xs text-bone bg-night px-2 py-0.5 border hairline">TBC-0000</span>
+            </div>
+            <h3 class="font-serif text-2xl text-bone mb-2">We look forward to seeing you.</h3>
+            <p id="conf-details" class="text-xs text-stone leading-relaxed mb-5"></p>
+            <a
+              id="conf-wa-link"
+              href="https://wa.me/971521205371"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="block w-full text-center px-5 py-3.5 bg-gold hover:bg-camel text-night text-xs font-medium tracking-[0.16em] uppercase transition-colors mb-2.5"
+            >
+              Send Confirmation to WhatsApp Concierge
+            </a>
+            <button
+              id="reset-booking-btn"
+              type="button"
+              class="block w-full text-center py-2 text-xs text-stone hover:text-bone underline underline-offset-4"
+            >
+              Modify Appointment
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILLAR 2: INTERACTIVE FABRIC SHORTLIST FOR HOME VISITS -->
+  <section id="fabrics" class="py-20 sm:py-24 border-t hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <p class="text-xs tracking-[0.24em] uppercase text-gold mb-3">02 · Fabric Shortlist for Home Visits</p>
+          <h2 class="font-serif text-3xl sm:text-5xl font-light text-bone">
+            12 of our 3,000+ cloths. <span class="italic text-stone">Curate your swatch bag.</span>
+          </h2>
+        </div>
+        <p class="text-sm text-stone/80 max-w-md leading-relaxed">
+          Shortlist your preferred mills and cloths below. When you book a home or office visit, your tailor brings those exact swatch books—alongside complementary recommendations.
+        </p>
+      </div>
+
+      <!-- Mill & Season Filters -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 mb-8 border-b hairline">
+        <div class="flex flex-wrap items-center gap-2" id="season-filter-bar">
+          <span class="text-[11px] tracking-[0.18em] uppercase text-ash mr-1">Season:</span>
+          <button type="button" data-season="All" class="season-btn px-3.5 py-1.5 text-xs tracking-[0.12em] uppercase border border-gold bg-gold/15 text-gold">All</button>
+          <button type="button" data-season="All season" class="season-btn px-3.5 py-1.5 text-xs tracking-[0.12em] uppercase border hairline text-stone hover:border-gold/50">All Season</button>
+          <button type="button" data-season="Summer" class="season-btn px-3.5 py-1.5 text-xs tracking-[0.12em] uppercase border hairline text-stone hover:border-gold/50">Dubai Summer</button>
+          <button type="button" data-season="Winter" class="season-btn px-3.5 py-1.5 text-xs tracking-[0.12em] uppercase border hairline text-stone hover:border-gold/50">Winter</button>
+          <button type="button" data-season="Black tie" class="season-btn px-3.5 py-1.5 text-xs tracking-[0.12em] uppercase border hairline text-stone hover:border-gold/50">Black Tie</button>
+          <button type="button" data-season="Occasion" class="season-btn px-3.5 py-1.5 text-xs tracking-[0.12em] uppercase border hairline text-stone hover:border-gold/50">Wedding Silk</button>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <label for="mill-filter" class="text-[11px] tracking-[0.18em] uppercase text-ash">Mill:</label>
+          <select id="mill-filter" class="bg-cocoa border hairline px-3 py-1.5 text-xs text-bone focus:outline-none focus:border-gold">
+            <option value="All">All Great Mills (12)</option>
+            <option value="Loro Piana">Loro Piana · Italy</option>
+            <option value="Ermenegildo Zegna">Ermenegildo Zegna · Italy</option>
+            <option value="Scabal">Scabal · Belgium / England</option>
+            <option value="Drago">Drago · Italy</option>
+            <option value="Reda">Reda · Italy</option>
+            <option value="Thomas Mason">Thomas Mason · England / Italy</option>
+            <option value="Guabello">Guabello · Italy</option>
+            <option value="Cerruti">Cerruti · Italy</option>
+            <option value="Söktaş">Söktaş · Turkey</option>
+            <option value="Italian Linen">Italian Linen · Italy</option>
+            <option value="Luiselle">Luiselle · Italy</option>
+            <option value="House selection">House Selection · India</option>
+          </select>
+          <span id="fabric-result-count" class="text-xs text-ash whitespace-nowrap">12 fabrics</span>
+        </div>
+      </div>
+
+      <!-- Fabric Cards Grid -->
+      <div id="fabrics-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
+
+      <!-- Heritage Mills Infinite Marquee -->
+      <div class="mt-14 pt-8 border-t hairline text-center">
+        <p class="text-[11px] tracking-[0.24em] uppercase text-ash mb-5">3,000+ Cloths in Our Business Bay Showroom From</p>
+        <div class="marquee-wrap marquee-mask overflow-hidden">
+          <div class="marquee-track gap-8 text-xs tracking-[0.22em] uppercase text-stone/80 py-1">
+            <div class="flex items-center gap-8 shrink-0"><span>Loro Piana</span><span class="text-gold">·</span><span>Ermenegildo Zegna</span><span class="text-gold">·</span><span>Scabal</span><span class="text-gold">·</span><span>Reda</span><span class="text-gold">·</span><span>Drago</span><span class="text-gold">·</span><span>Cerruti</span><span class="text-gold">·</span><span>Guabello</span><span class="text-gold">·</span><span>Thomas Mason</span><span class="text-gold">·</span><span>Söktaş</span><span class="text-gold">·</span><span>Luiselle</span><span class="text-gold">·</span></div>
+            <div class="flex items-center gap-8 shrink-0" aria-hidden="true"><span>Loro Piana</span><span class="text-gold">·</span><span>Ermenegildo Zegna</span><span class="text-gold">·</span><span>Scabal</span><span class="text-gold">·</span><span>Reda</span><span class="text-gold">·</span><span>Drago</span><span class="text-gold">·</span><span>Cerruti</span><span class="text-gold">·</span><span>Guabello</span><span class="text-gold">·</span><span>Thomas Mason</span><span class="text-gold">·</span><span>Söktaş</span><span class="text-gold">·</span><span>Luiselle</span><span class="text-gold">·</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILLAR 3: DEDICATED CORPORATE & WEDDING FUNNELS -->
+  <section id="funnels" class="py-20 sm:py-24 bg-cocoa/45 border-t hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <p class="text-xs tracking-[0.24em] uppercase text-gold mb-3">03 · High-Value Inquiry Flows</p>
+          <h2 class="font-serif text-3xl sm:text-5xl font-light text-bone">
+            Corporate &amp; Wedding <span class="italic text-stone">concierge.</span>
+          </h2>
+        </div>
+
+        <!-- Funnel Switcher Tabs -->
+        <div class="inline-flex border hairline bg-night p-1 self-start">
+          <button
+            type="button"
+            id="tab-corporate"
+            class="funnel-tab-btn px-5 py-2.5 text-xs tracking-[0.16em] uppercase bg-gold text-night font-medium transition-colors"
+            data-tab="corporate"
+          >
+            Corporate &amp; B2B Teams
+          </button>
+          <button
+            type="button"
+            id="tab-wedding"
+            class="funnel-tab-btn px-5 py-2.5 text-xs tracking-[0.16em] uppercase text-stone hover:text-bone transition-colors"
+            data-tab="wedding"
+          >
+            Groom &amp; Wedding Atelier
+          </button>
+        </div>
+      </div>
+
+      <!-- CORPORATE FUNNEL PANEL -->
+      <div id="panel-corporate" class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-5 relative overflow-hidden border hairline min-h-[340px] flex flex-col justify-end p-7">
+          <img
+            src="https://bespokecorner.ae/assets/_r/catalog/english-suit-960.webp"
+            alt="Corporate tailoring in Business Bay and DIFC"
+            loading="lazy"
+            class="absolute inset-0 w-full h-full object-cover object-top"
+          />
+          <div class="absolute inset-0 card-gradient"></div>
+          <div class="relative z-10">
+            <p class="text-[11px] tracking-[0.2em] uppercase text-gold mb-2">DIFC · Business Bay · Downtown</p>
+            <h3 class="font-serif text-3xl text-bone mb-3">Tailoring for executive teams.</h3>
+            <p class="text-xs sm:text-sm text-stone/90 leading-relaxed mb-5">
+              One fabric and one sharp silhouette across your team—individually patterned and measured at your office so no one loses a working day. Every pattern stays on file for seamless new-joiner reorders.
+            </p>
+            <ul class="space-y-2 text-xs text-stone">
+              <li><span class="text-gold mr-2">I.</span>No fixed minimum — 1 executive or a 40+ hospitality team</li>
+              <li><span class="text-gold mr-2">II.</span>Sample garment approved before full production cut</li>
+              <li><span class="text-gold mr-2">III.</span>Brand-matched linings, ties &amp; subtle logo embroidery</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-night border hairline p-6 sm:p-8">
+          <h3 class="font-serif text-2xl text-bone mb-1">Request a Corporate Tailoring Brief</h3>
+          <p class="text-xs text-ash mb-6">Tell us your headcount and scope—we'll respond the same day with cloth recommendations, timeline, and itemised pricing.</p>
+
+          <div class="space-y-5">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="corp-company" class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2">Company / Organization *</label>
+                <input id="corp-company" type="text" placeholder="e.g. DIFC Advisory Partners" class="w-full bg-cocoa/50 border hairline px-3.5 py-2.5 text-sm text-bone placeholder:text-ash/70 focus:outline-none focus:border-gold" />
+              </div>
+              <div>
+                <label for="corp-size" class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2">Team Headcount</label>
+                <select id="corp-size" class="w-full bg-cocoa/50 border hairline px-3.5 py-2.5 text-sm text-bone focus:outline-none focus:border-gold">
+                  <option value="1–5 Executives">1–5 Executives</option>
+                  <option value="6–15 Client-Facing Staff">6–15 Client-Facing Staff</option>
+                  <option value="16–40 Office / Hospitality Team">16–40 Office / Hospitality Team</option>
+                  <option value="40+ Enterprise / Multi-Branch">40+ Enterprise / Multi-Branch</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <span class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2.5">Garments Required</span>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs">
+                <label class="flex items-center gap-2 p-2.5 border hairline bg-cocoa/30 cursor-pointer hover:border-gold/50">
+                  <input type="checkbox" class="corp-garment accent-[#a98c5b]" value="Client-Facing Suits" checked />
+                  <span>Client-Facing Suits</span>
+                </label>
+                <label class="flex items-center gap-2 p-2.5 border hairline bg-cocoa/30 cursor-pointer hover:border-gold/50">
+                  <input type="checkbox" class="corp-garment accent-[#a98c5b]" value="Shirts & Blouses" checked />
+                  <span>Shirts &amp; Blouses</span>
+                </label>
+                <label class="flex items-center gap-2 p-2.5 border hairline bg-cocoa/30 cursor-pointer hover:border-gold/50">
+                  <input type="checkbox" class="corp-garment accent-[#a98c5b]" value="Hospitality / Front-of-House" />
+                  <span>Hospitality Uniforms</span>
+                </label>
+                <label class="flex items-center gap-2 p-2.5 border hairline bg-cocoa/30 cursor-pointer hover:border-gold/50">
+                  <input type="checkbox" class="corp-garment accent-[#a98c5b]" value="Gala / Event Wear" />
+                  <span>Gala &amp; Event Wear</span>
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <span class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2.5">Corporate Options</span>
+              <div class="flex flex-wrap gap-3 text-xs">
+                <label class="inline-flex items-center gap-2 px-3 py-2 border hairline bg-cocoa/30 cursor-pointer">
+                  <input type="checkbox" id="corp-onsite" class="accent-[#a98c5b]" checked />
+                  <span>On-site office measuring in Dubai</span>
+                </label>
+                <label class="inline-flex items-center gap-2 px-3 py-2 border hairline bg-cocoa/30 cursor-pointer">
+                  <input type="checkbox" id="corp-branding" class="accent-[#a98c5b]" />
+                  <span>Brand-matched linings / logo embroidery</span>
+                </label>
+                <label class="inline-flex items-center gap-2 px-3 py-2 border hairline bg-cocoa/30 cursor-pointer">
+                  <input type="checkbox" id="corp-climate" class="accent-[#a98c5b]" checked />
+                  <span>Breathable Dubai-climate wool</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="corp-contact" class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2">Contact Name *</label>
+                <input id="corp-contact" type="text" placeholder="Your name & role" class="w-full bg-cocoa/50 border hairline px-3.5 py-2.5 text-sm text-bone placeholder:text-ash/70 focus:outline-none focus:border-gold" />
+              </div>
+              <div>
+                <label for="corp-email" class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2">Work Email or Phone *</label>
+                <input id="corp-email" type="text" placeholder="name@company.ae / +971..." class="w-full bg-cocoa/50 border hairline px-3.5 py-2.5 text-sm text-bone placeholder:text-ash/70 focus:outline-none focus:border-gold" />
+              </div>
+            </div>
+
+            <div id="corp-error" class="hidden p-3 border border-red-400/40 bg-red-950/40 text-xs text-red-200"></div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button id="submit-corp-btn" type="button" class="btn-luxury px-6 py-3.5 bg-gold hover:bg-camel text-night text-xs font-medium tracking-[0.18em] uppercase transition-colors">
+                Generate Corporate Brief
+              </button>
+              <a
+                href="mailto:contact@bespokecorner.ae?subject=Corporate%20tailoring%20enquiry"
+                class="px-5 py-3.5 border hairline hover:border-gold text-xs tracking-[0.16em] uppercase text-stone hover:text-gold transition-colors"
+              >
+                Email contact@bespokecorner.ae
+              </a>
+            </div>
+
+            <!-- Corporate Result Box -->
+            <div id="corp-result" class="hidden p-5 bg-umber/35 border border-gold text-xs space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="uppercase tracking-[0.18em] text-gold font-medium">Corporate Brief Ready</span>
+                <span id="corp-ref" class="font-mono text-stone"></span>
+              </div>
+              <p id="corp-summary-text" class="text-stone leading-relaxed"></p>
+              <div class="flex flex-wrap gap-3 pt-1">
+                <a id="corp-wa-link" href="https://wa.me/971521205371" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-gold text-night font-medium uppercase tracking-[0.14em]">
+                  Send Brief on WhatsApp
+                </a>
+                <a id="corp-mailto-link" href="mailto:contact@bespokecorner.ae" class="px-5 py-2.5 border hairline text-bone uppercase tracking-[0.14em] hover:border-gold">
+                  Send via Email
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- WEDDING FUNNEL PANEL -->
+      <div id="panel-wedding" class="hidden grid lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-5 relative overflow-hidden border hairline min-h-[340px] flex flex-col justify-end p-7">
+          <img
+            src="https://bespokecorner.ae/assets/img/groom.jpg"
+            alt="Groom in an ivory silk bandhgala with tone-on-tone embroidery"
+            loading="lazy"
+            class="absolute inset-0 w-full h-full object-cover object-top"
+          />
+          <div class="absolute inset-0 card-gradient"></div>
+          <div class="relative z-10">
+            <p class="text-[11px] tracking-[0.2em] uppercase text-gold mb-2">Grooms · Best Men · Wedding Parties</p>
+            <h3 class="font-serif text-3xl text-bone mb-3">Every ceremony, planned together.</h3>
+            <p class="text-xs sm:text-sm text-stone/90 leading-relaxed mb-5">
+              From South Asian sherwanis and ivory silk bandhgalas to Midnight Barathea tuxedos and hand-embroidered Agbadas. Bring swatches of the bride's attire so we match cloth and thread seamlessly.
+            </p>
+            <ul class="space-y-2 text-xs text-stone">
+              <li><span class="text-gold mr-2">I.</span>Plan all multi-event outfits in a single appointment</li>
+              <li><span class="text-gold mr-2">II.</span>Allow 6–8 weeks from first visit to final collection</li>
+              <li><span class="text-gold mr-2">III.</span>Whole wedding party measured in one showroom or home sitting</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-night border hairline p-6 sm:p-8">
+          <h3 class="font-serif text-2xl text-bone mb-1">Build Your Wedding Wardrobe Plan</h3>
+          <p class="text-xs text-ash mb-6">Enter your wedding date and ceremonies—we'll map your fitting schedule and prepare the right silk, wool, and embroidery books.</p>
+
+          <div class="space-y-5">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="wed-tradition" class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2">Wedding Style / Tradition</label>
+                <select id="wed-tradition" class="w-full bg-cocoa/50 border hairline pl-3.5 pr-9 py-2.5 text-sm text-bone focus:outline-none focus:border-gold">
+                  <option value="South Asian Wedding (Mehndi, Baraat & Reception)">South Asian (Mehndi, Baraat &amp; Reception)</option>
+                  <option value="Black-Tie / Civil / Church Wedding">Black-Tie / Civil / Church Wedding</option>
+                  <option value="Nigerian / Traditional (Agbada & White Wedding)">Nigerian / Traditional (Agbada &amp; Tuxedo)</option>
+                  <option value="Multi-Event Destination Wedding">Multi-Event Destination Wedding</option>
+                </select>
+              </div>
+              <div>
+                <label for="wed-date" class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2">Wedding Date *</label>
+                <input id="wed-date" type="date" class="w-full bg-cocoa/50 border hairline px-3.5 py-2.5 text-sm text-bone focus:outline-none focus:border-gold" />
+              </div>
+            </div>
+
+            <!-- Dynamic Lead-Time Advisor Banner -->
+            <div id="wed-timeline-hint" class="p-3.5 bg-cocoa/50 border hairline text-xs text-stone flex items-start gap-2.5">
+              <span class="text-gold font-medium">Timeline:</span>
+              <span>Select your wedding date to calculate your ideal first-fitting window (6–8 weeks recommended; longer for multi-event wardrobes).</span>
+            </div>
+
+            <div>
+              <span class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2.5">Outfits to Tailor</span>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs">
+                <label class="flex items-center gap-2 p-2.5 border hairline bg-cocoa/30 cursor-pointer hover:border-gold/50">
+                  <input type="checkbox" class="wed-outfit accent-[#a98c5b]" value="Bespoke Tuxedo" checked />
+                  <span>Midnight Tuxedo</span>
+                </label>
+                <label class="flex items-center gap-2 p-2.5 border hairline bg-cocoa/30 cursor-pointer hover:border-gold/50">
+                  <input type="checkbox" class="wed-outfit accent-[#a98c5b]" value="Ivory Silk Bandhgala" />
+                  <span>Bandhgala</span>
+                </label>
+                <label class="flex items-center gap-2 p-2.5 border hairline bg-cocoa/30 cursor-pointer hover:border-gold/50">
+                  <input type="checkbox" class="wed-outfit accent-[#a98c5b]" value="Hand-Embroidered Sherwani" />
+                  <span>Sherwani</span>
+                </label>
+                <label class="flex items-center gap-2 p-2.5 border hairline bg-cocoa/30 cursor-pointer hover:border-gold/50">
+                  <input type="checkbox" class="wed-outfit accent-[#a98c5b]" value="Three-Piece Groom Suit" />
+                  <span>Three-Piece Suit</span>
+                </label>
+                <label class="flex items-center gap-2 p-2.5 border hairline bg-cocoa/30 cursor-pointer hover:border-gold/50">
+                  <input type="checkbox" class="wed-outfit accent-[#a98c5b]" value="Agbada / Babban Riga" />
+                  <span>Agbada / Kaftan</span>
+                </label>
+                <label class="flex items-center gap-2 p-2.5 border hairline bg-cocoa/30 cursor-pointer hover:border-gold/50">
+                  <input type="checkbox" class="wed-outfit accent-[#a98c5b]" value="Groomsmen / Family Suits" />
+                  <span>Groomsmen Party</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div>
+                <label for="wed-party" class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2">Party Size</label>
+                <select id="wed-party" class="w-full bg-cocoa/50 border hairline px-3.5 py-2.5 text-sm text-bone focus:outline-none focus:border-gold">
+                  <option value="Groom Only">Groom Only</option>
+                  <option value="Groom + Father / Best Man (2–3)">Groom + 1–2 Family</option>
+                  <option value="Full Wedding Party (4–8+)">Full Wedding Party (4–8+)</option>
+                </select>
+              </div>
+              <div>
+                <label for="wed-name" class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2">Groom / Client Name *</label>
+                <input id="wed-name" type="text" placeholder="Your name" class="w-full bg-cocoa/50 border hairline px-3.5 py-2.5 text-sm text-bone placeholder:text-ash/70 focus:outline-none focus:border-gold" />
+              </div>
+              <div>
+                <label for="wed-phone" class="block text-[11px] tracking-[0.18em] uppercase text-ash mb-2">WhatsApp Number *</label>
+                <input id="wed-phone" type="tel" placeholder="+971 50..." class="w-full bg-cocoa/50 border hairline px-3.5 py-2.5 text-sm text-bone placeholder:text-ash/70 focus:outline-none focus:border-gold" />
+              </div>
+            </div>
+
+            <label class="inline-flex items-center gap-2.5 text-xs text-stone cursor-pointer">
+              <input type="checkbox" id="wed-bride-match" class="accent-[#a98c5b]" checked />
+              <span>I will bring fabric swatches of the bride's outfit for thread &amp; colour matching</span>
+            </label>
+
+            <div id="wed-error" class="hidden p-3 border border-red-400/40 bg-red-950/40 text-xs text-red-200"></div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <button id="submit-wed-btn" type="button" class="btn-luxury px-6 py-3.5 bg-gold hover:bg-camel text-night text-xs font-medium tracking-[0.18em] uppercase transition-colors">
+                Create Wedding Wardrobe Brief
+              </button>
+            </div>
+
+            <!-- Wedding Result Box -->
+            <div id="wed-result" class="hidden p-5 bg-umber/35 border border-gold text-xs space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="uppercase tracking-[0.18em] text-gold font-medium">Wedding Atelier Plan Ready</span>
+                <span id="wed-ref" class="font-mono text-stone"></span>
+              </div>
+              <p id="wed-summary-text" class="text-stone leading-relaxed"></p>
+              <div class="flex flex-wrap gap-3 pt-1">
+                <a id="wed-wa-link" href="https://wa.me/971521205371" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-gold text-night font-medium uppercase tracking-[0.14em]">
+                  Send Plan on WhatsApp
+                </a>
+                <a href="#booking" class="px-5 py-2.5 border hairline text-bone uppercase tracking-[0.14em] hover:border-gold">
+                  Pick Fitting Slot Above
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BESPOKE CATALOG (MEN, WOMEN, TRADITIONAL WEAR) -->
+  <section id="catalog" class="py-20 sm:py-24 border-t hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <p class="text-xs tracking-[0.24em] uppercase text-gold mb-3">The Catalog · All Made to Measure</p>
+          <h2 class="font-serif text-3xl sm:text-5xl font-light text-bone">
+            Men, women &amp; <span class="italic text-stone">traditional dress.</span>
+          </h2>
+        </div>
+
+        <div class="flex flex-wrap gap-2" id="catalog-filter-bar">
+          <button type="button" data-cat="All" class="cat-btn px-4 py-2 text-xs tracking-[0.14em] uppercase border border-gold bg-gold/15 text-gold">All (15)</button>
+          <button type="button" data-cat="Men" class="cat-btn px-4 py-2 text-xs tracking-[0.14em] uppercase border hairline text-stone hover:border-gold/50">Men (6)</button>
+          <button type="button" data-cat="Women" class="cat-btn px-4 py-2 text-xs tracking-[0.14em] uppercase border hairline text-stone hover:border-gold/50">Women (3)</button>
+          <button type="button" data-cat="Traditional" class="cat-btn px-4 py-2 text-xs tracking-[0.14em] uppercase border hairline text-stone hover:border-gold/50">Traditional (6)</button>
+        </div>
+      </div>
+
+      <div id="catalog-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- 6-CHAPTER CRAFTSMANSHIP PROCESS -->
+  <section id="craft" class="py-20 sm:py-24 bg-cocoa/45 border-t hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12">
+        <p class="text-xs tracking-[0.24em] uppercase text-gold mb-3">How It Works · Full Bespoke</p>
+        <h2 class="font-serif text-3xl sm:text-5xl font-light text-bone">
+          How your suit <span class="italic text-stone">is made.</span>
+        </h2>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-5 space-y-2" id="craft-steps-list"></div>
+        <div class="lg:col-span-7">
+          <div class="relative aspect-[16/10] overflow-hidden border hairline bg-night">
+            <img id="craft-active-img" src="https://bespokecorner.ae/assets/film/01-consultation.jpg" alt="Bespoke consultation" class="w-full h-full object-cover transition-opacity duration-300" />
+            <div class="absolute inset-0 bg-gradient-to-t from-night/85 via-transparent to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
+              <p id="craft-active-chapter" class="text-[11px] tracking-[0.22em] uppercase text-gold mb-1.5">Chapter I / VI</p>
+              <h3 id="craft-active-title" class="font-serif text-2xl sm:text-3xl text-bone mb-2">Consultation</h3>
+              <p id="craft-active-desc" class="text-sm text-stone/90 max-w-lg">We talk about what you need, then take your measurements.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOOGLE REVIEWS & SHOWROOM FOOTER -->
+  <section id="reviews" class="py-20 sm:py-24 border-t hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+        <div>
+          <p class="text-xs tracking-[0.24em] uppercase text-gold mb-3">Google Reviews</p>
+          <h2 class="font-serif text-3xl sm:text-5xl font-light text-bone">
+            4.9 out of 5 <span class="italic text-stone">from 81 clients.</span>
+          </h2>
+        </div>
+        <a href="#booking" class="text-xs tracking-[0.18em] uppercase text-gold hover:text-bone transition-colors underline underline-offset-8">
+          Reserve Your Fitting →
+        </a>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="p-7 bg-cocoa/40 border hairline flex flex-col justify-between">
+          <div>
+            <div class="text-gold tracking-widest text-sm mb-4">★★★★★</div>
+            <p class="font-serif text-lg leading-relaxed text-bone/95 mb-6">
+              “Had my first suit made at Bespoke Corner Dubai and honestly since then I keep going back for more… I got full canvas handmade suits and the fitting has always been spot on.”
+            </p>
+          </div>
+          <p class="text-xs tracking-[0.16em] uppercase text-ash">Afroz · Google Review</p>
+        </article>
+
+        <article class="p-7 bg-cocoa/40 border hairline flex flex-col justify-between">
+          <div>
+            <div class="text-gold tracking-widest text-sm mb-4">★★★★★</div>
+            <p class="font-serif text-lg leading-relaxed text-bone/95 mb-6">
+              “From the personalized consultation to picking out high-quality fabrics like Zegna and Loro Piana, the attention to detail was exceptional… The final product fits flawlessly, with clean shoulders and immaculate stitching.”
+            </p>
+          </div>
+          <p class="text-xs tracking-[0.16em] uppercase text-ash">Zeeshan D. · Google Review</p>
+        </article>
+
+        <article class="p-7 bg-cocoa/40 border hairline flex flex-col justify-between">
+          <div>
+            <div class="text-gold tracking-widest text-sm mb-4">★★★★★</div>
+            <p class="font-serif text-lg leading-relaxed text-bone/95 mb-6">
+              “Exceptional tailoring and impeccable attention to detail. The fit, finishing, and craftsmanship were outstanding.”
+            </p>
+          </div>
+          <p class="text-xs tracking-[0.16em] uppercase text-ash">Prakash J. · Google Review</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-cocoa/60 border-t hairline pt-16 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b hairline">
+        <div>
+          <img src="https://bespokecorner.ae/assets/brand/tbc-logo-gold.svg" alt="The Bespoke Corner" class="h-7 w-auto mb-4" onerror="this.style.display='none';" />
+          <p class="text-xs text-stone/80 leading-relaxed">
+            Bespoke tailoring for men and women in Business Bay, Dubai. Everything we make starts with a paper pattern drawn just for you.
+          </p>
+        </div>
+
+        <div>
+          <p class="text-[11px] tracking-[0.2em] uppercase text-gold mb-3">Showroom</p>
+          <p class="text-sm text-bone leading-relaxed">
+            Shop 4, Ground Floor<br />
+            Damac Majestine Tower<br />
+            Business Bay, Dubai
+          </p>
+        </div>
+
+        <div>
+          <p class="text-[11px] tracking-[0.2em] uppercase text-gold mb-3">Hours</p>
+          <p class="text-sm text-bone">Sat – Thu · 11:00 – 20:00</p>
+          <p class="text-sm text-ash mt-1">Friday · Closed</p>
+          <p class="text-xs text-stone/75 mt-2">Home &amp; office visits across Dubai at no extra charge.</p>
+        </div>
+
+        <div>
+          <p class="text-[11px] tracking-[0.2em] uppercase text-gold mb-3">Direct Contact</p>
+          <ul class="space-y-2 text-sm text-bone">
+            <li><a href="tel:+971521205371" class="hover:text-gold transition-colors">052 120 5371</a></li>
+            <li><a href="mailto:contact@bespokecorner.ae" class="hover:text-gold transition-colors">contact@bespokecorner.ae</a></li>
+            <li><a href="https://wa.me/971521205371?text=Hello%2C%20I%E2%80%99d%20like%20to%20book%20a%20fitting." target="_blank" rel="noopener noreferrer" class="text-gold hover:text-camel transition-colors">WhatsApp Concierge →</a></li>
+            <li class="text-ash text-xs">Instagram @TBCdubai</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-ash">
+        <p>© 2026 The Bespoke Corner Men Tailoring · Dubai DET professional licence 867786</p>
+        <p>Interactive Redesign Concept by <span class="text-stone">Twinflow Solutions</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SLIDE-OVER FABRIC SWATCH BAG DRAWER -->
+  <div id="swatch-drawer-backdrop" class="hidden fixed inset-0 z-50 bg-night/75 backdrop-blur-sm"></div>
+  <aside
+    id="swatch-drawer"
+    class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-night border-l hairline transform translate-x-full transition-transform duration-300 flex flex-col"
+    aria-label="Fabric Swatch Bag"
+  >
+    <div class="p-6 border-b hairline flex items-center justify-between">
+      <div>
+        <p class="text-[11px] tracking-[0.2em] uppercase text-gold">Home Visit Shortlist</p>
+        <h3 class="font-serif text-2xl text-bone">Your Swatch Bag</h3>
+      </div>
+      <button id="close-swatch-drawer-btn" type="button" class="w-9 h-9 inline-flex items-center justify-center bg-cocoa border border-gold/50 text-bone hover:bg-gold hover:text-night text-sm font-medium transition-colors" aria-label="Close Swatch Bag">
+        ✕
+      </button>
+    </div>
+
+    <div id="drawer-items-list" class="flex-1 overflow-y-auto p-6 space-y-4"></div>
+
+    <div class="p-6 border-t hairline bg-cocoa/50 space-y-3">
+      <div class="flex items-center justify-between text-xs text-stone">
+        <span>Mills to bring to your fitting:</span>
+        <span id="drawer-mills-count" class="text-gold font-medium">0 mills</span>
+      </div>
+      <button
+        id="drawer-book-home-btn"
+        type="button"
+        class="btn-luxury w-full py-3.5 bg-gold hover:bg-camel text-night text-xs font-medium tracking-[0.18em] uppercase transition-colors"
+      >
+        Book Home Visit With These Swatches
+      </button>
+      <button
+        id="drawer-clear-btn"
+        type="button"
+        class="w-full py-2 text-xs text-ash hover:text-stone transition-colors"
+      >
+        Clear Shortlist
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-opacity duration-200 bg-cocoa border border-gold px-5 py-3 text-xs tracking-[0.12em] uppercase text-bone shadow-2xl"></div>
+
+  <script>
+    const WA_BASE = 'https://wa.me/971521205371';
+
+    const FABRICS = [
+      {
+        id: 'tasmanian-navy',
+        name: 'Tasmanian Navy',
+        mill: 'Loro Piana',
+        origin: 'Italy',
+        composition: '100% wool, Super 150s',
+        weight: '250 g/m',
+        season: 'All season',
+        note: 'A fine wool with a soft sheen. Our first choice for a first bespoke suit.',
+        img: 'https://bespokecorner.ae/assets/_r/fabric/tasmanian-navy-960.webp',
+      },
+      {
+        id: 'milmil-charcoal',
+        name: '15milmil15 Charcoal',
+        mill: 'Ermenegildo Zegna',
+        origin: 'Italy',
+        composition: '100% wool, 15.0 micron',
+        weight: '240 g/m',
+        season: 'All season',
+        note: 'Smooth, light and resists creasing. Good for long days, from the office to dinner.',
+        img: 'https://bespokecorner.ae/assets/_r/fabric/milmil-charcoal-960.webp',
+      },
+      {
+        id: 'chocolate-flannel',
+        name: 'Chocolate Flannel',
+        mill: 'Scabal',
+        origin: 'Belgium · England',
+        composition: '100% wool flannel',
+        weight: '340 g/m',
+        season: 'Winter',
+        note: 'Soft and brushed, with a deep colour. For cooler evenings and travel.',
+        img: 'https://bespokecorner.ae/assets/_r/fabric/chocolate-flannel-960.webp',
+      },
+      {
+        id: 'camel-hopsack',
+        name: 'Camel Hopsack',
+        mill: 'Drago',
+        origin: 'Italy',
+        composition: '100% wool, open hopsack weave',
+        weight: '270 g/m',
+        season: 'Summer',
+        note: 'An open weave that stays cool in the Dubai heat and holds its shape.',
+        img: 'https://bespokecorner.ae/assets/_r/fabric/camel-hopsack-960.webp',
+      },
+      {
+        id: 'sand-linen',
+        name: 'Sand Linen',
+        mill: 'Italian Linen',
+        origin: 'Italy',
+        composition: '100% linen',
+        weight: '280 g/m',
+        season: 'Summer',
+        note: 'Cool and dry. It creases naturally, as linen does.',
+        img: 'https://bespokecorner.ae/assets/_r/fabric/sand-linen-960.webp',
+      },
+      {
+        id: 'ivory-silk',
+        name: 'Ivory Raw Silk',
+        mill: 'House selection',
+        origin: 'India',
+        composition: '100% raw silk',
+        weight: '220 g/m',
+        season: 'Occasion',
+        note: 'Raw silk with a natural texture and a soft shine. Our fabric for weddings.',
+        img: 'https://bespokecorner.ae/assets/_r/fabric/ivory-silk-960.webp',
+      },
+      {
+        id: 'midnight-barathea',
+        name: 'Midnight Barathea',
+        mill: 'Reda',
+        origin: 'Italy',
+        composition: '100% wool barathea',
+        weight: '280 g/m',
+        season: 'Black tie',
+        note: 'Midnight blue looks deeper than black in evening light. The classic tuxedo fabric.',
+        img: 'https://bespokecorner.ae/assets/_r/fabric/midnight-barathea-960.webp',
+      },
+      {
+        id: 'giza-poplin',
+        name: 'Giza Poplin',
+        mill: 'Thomas Mason',
+        origin: 'England · Italy',
+        composition: '100% Giza cotton, 2-ply',
+        weight: '100 g/m²',
+        season: 'All season',
+        note: 'Fine Egyptian cotton, crisp and cool to wear. Our first choice for bespoke shirts.',
+        img: 'https://bespokecorner.ae/assets/_r/fabric/giza-poplin-960.webp',
+      },
+      {
+        id: 'guabello-check',
+        name: 'Grey-Brown Check',
+        mill: 'Guabello',
+        origin: 'Italy',
+        composition: '100% wool, fine check',
+        weight: '260 g/m',
+        season: 'All season',
+        note: 'A subtle check from Biella that looks a soft brown-grey from a distance.',
+        img: 'https://bespokecorner.ae/assets/_r/fabric/guabello-glen-960.webp',
+      },
+      {
+        id: 'cerruti-sharkskin',
+        name: 'Silver Sharkskin',
+        mill: 'Cerruti',
+        origin: 'Italy',
+        composition: '100% wool, sharkskin weave',
+        weight: '250 g/m',
+        season: 'All season',
+        note: 'Two tones woven together, so the fabric shifts from silver to grey as you move.',
+        img: 'https://bespokecorner.ae/assets/_r/fabric/cerruti-sharkskin-960.webp',
+      },
+      {
+        id: 'soktas-sky',
+        name: 'Sky End-on-End',
+        mill: 'Söktaş',
+        origin: 'Turkey',
+        composition: '100% cotton, end-on-end',
+        weight: '110 g/m²',
+        season: 'All season',
+        note: 'Blue and white threads woven together for a soft blue that pairs with navy and grey.',
+        img: 'https://bespokecorner.ae/assets/_r/fabric/soktas-endonend-960.webp',
+      },
+      {
+        id: 'luiselle-olive',
+        name: 'Olive Linen',
+        mill: 'Luiselle',
+        origin: 'Italy',
+        composition: '100% linen',
+        weight: '260 g/m',
+        season: 'Summer',
+        note: 'An earthy Italian linen for summer suits and kaftans. Gets softer with every wear.',
+        img: 'https://bespokecorner.ae/assets/_r/fabric/luiselle-olive-960.webp',
+      },
+    ];
+
+    const CATALOG = [
+      { id: 'italian-suit', name: 'The Italian Suit', category: 'Men', tags: 'Business · Wedding', desc: 'Soft shoulders and a light, easy fit.', img: 'https://bespokecorner.ae/assets/_r/img/hero-1600.webp', garmentOpt: 'The Italian Suit' },
+      { id: 'english-suit', name: 'The English Suit', category: 'Men', tags: 'Business', desc: 'Strong shoulders and a fitted waist, in the Savile Row tradition.', img: 'https://bespokecorner.ae/assets/_r/catalog/english-suit-960.webp', garmentOpt: 'The English Suit' },
+      { id: 'three-piece', name: 'The Three-Piece', category: 'Men', tags: 'Business · Wedding', desc: 'Jacket, trousers and a matching waistcoat.', img: 'https://bespokecorner.ae/assets/_r/catalog/three-piece-960.webp', garmentOpt: 'The Three-Piece Suit' },
+      { id: 'tuxedo', name: 'The Tuxedo', category: 'Men', tags: 'Black tie · Wedding', desc: 'Peak or shawl lapels in silk, for black tie.', img: 'https://bespokecorner.ae/assets/_r/img/tuxedo-960.webp', garmentOpt: 'The Tuxedo' },
+      { id: 'linen-suit', name: 'The Linen Suit', category: 'Men', tags: 'Everyday · Wedding', desc: 'Light and unlined, for the Dubai summer.', img: 'https://bespokecorner.ae/assets/_r/catalog/linen-suit-960.webp', garmentOpt: 'The Linen Suit' },
+      { id: 'bespoke-shirt', name: 'The Bespoke Shirt', category: 'Men', tags: 'Business · Everyday', desc: 'Your collar, your cuff, your monogram.', img: 'https://bespokecorner.ae/assets/_r/catalog/shirt-960.webp', garmentOpt: 'Bespoke Shirts' },
+      { id: 'pantsuit', name: 'The Pantsuit', category: 'Women', tags: 'Business', desc: "Cut for a woman's body, never adapted from a man's pattern.", img: 'https://bespokecorner.ae/assets/_r/img/women-960.webp', garmentOpt: "Women's Pantsuit / Double-Breasted" },
+      { id: 'double-breasted', name: 'The Double-Breasted', category: 'Women', tags: 'Business · Black tie', desc: 'Strong shoulders and wide, pressed trousers.', img: 'https://bespokecorner.ae/assets/_r/img/boardroom-960.webp', garmentOpt: "Women's Pantsuit / Double-Breasted" },
+      { id: 'womens-tuxedo', name: "The Women's Tuxedo", category: 'Women', tags: 'Black tie', desc: 'Silk lapels and sharp trousers, made to your measurements.', img: 'https://bespokecorner.ae/assets/_r/catalog/le-smoking-960.webp', garmentOpt: "The Women's Tuxedo" },
+      { id: 'bandhgala', name: 'The Bandhgala', category: 'Traditional', tags: 'Wedding · Eid', desc: 'The Jodhpuri jacket, with a mandarin collar.', img: 'https://bespokecorner.ae/assets/img/groom.jpg', garmentOpt: 'The Bandhgala / Sherwani' },
+      { id: 'sherwani', name: 'The Sherwani', category: 'Traditional', tags: 'Wedding', desc: 'The long wedding coat, with embroidery in matching thread.', img: 'https://bespokecorner.ae/assets/catalog/sherwani.jpg', garmentOpt: 'The Bandhgala / Sherwani' },
+      { id: 'kaftan', name: 'The Kaftan', category: 'Traditional', tags: 'Eid · Everyday', desc: 'A traditional kaftan, tailored to you, in linen or fine cotton.', img: 'https://bespokecorner.ae/assets/catalog/kaftan.jpg', garmentOpt: 'The Agbada / Kaftan' },
+      { id: 'nigerian-kaftan', name: 'The Nigerian Kaftan', category: 'Traditional', tags: 'Wedding · Everyday', desc: 'Long and clean, with embroidery at the collar and cuffs.', img: 'https://bespokecorner.ae/assets/catalog/nigerian-kaftan.jpg', garmentOpt: 'The Agbada / Kaftan' },
+      { id: 'agbada', name: 'The Agbada', category: 'Traditional', tags: 'Wedding · Eid', desc: 'The grand robe, embroidered by hand, for weddings and big occasions.', img: 'https://bespokecorner.ae/assets/catalog/agbada.jpg', garmentOpt: 'The Agbada / Kaftan' },
+      { id: 'babban-riga', name: 'The Babban Riga', category: 'Traditional', tags: 'Wedding · Eid', desc: 'The great gown, in one colour, embroidered by hand at the chest.', img: 'https://bespokecorner.ae/assets/catalog/babban-riga.jpg', garmentOpt: 'The Agbada / Kaftan' },
+    ];
+
+    const CRAFT_STEPS = [
+      { roman: 'I', title: 'Consultation', desc: 'We talk about what you need, then take your measurements.', img: 'https://bespokecorner.ae/assets/film/01-consultation.jpg' },
+      { roman: 'II', title: 'The Fabric', desc: 'You choose your fabric from Loro Piana, Zegna, Scabal and more.', img: 'https://bespokecorner.ae/assets/film/02-cloth.jpg' },
+      { roman: 'III', title: 'The Pattern', desc: 'We draw a paper pattern made only for you and keep it on file.', img: 'https://bespokecorner.ae/assets/film/03-pattern.jpg' },
+      { roman: 'IV', title: 'The Cut', desc: 'Your fabric is cut by hand in our Business Bay atelier.', img: 'https://bespokecorner.ae/assets/film/04-cut.jpg' },
+      { roman: 'V', title: 'The Fitting', desc: 'We fit the basted garment on you and adjust it until it is right.', img: 'https://bespokecorner.ae/assets/film/05-fitting.jpg' },
+      { roman: 'VI', title: 'The Finish', desc: 'Final hand-stitching and pressing. Ready to wear.', img: 'https://bespokecorner.ae/assets/film/06-finish.jpg' },
+    ];
+
+    const TIME_SLOTS = ['11:00', '12:30', '14:00', '15:30', '17:00', '18:30'];
+
+    const state = {
+      shortlist: [],
+      seasonFilter: 'All',
+      millFilter: 'All',
+      catalogFilter: 'All',
+      bookingMode: 'showroom',
+      selectedDate: '',
+      selectedTime: '14:00',
+      activeCraft: 0,
+    };
+
+    try {
+      const saved = localStorage.getItem('tbc_shortlist_v1');
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed)) state.shortlist = parsed.filter((id) => FABRICS.some((f) => f.id === id));
+      }
+    } catch (_) {}
+
+    function persistShortlist() {
+      try {
+        localStorage.setItem('tbc_shortlist_v1', JSON.stringify(state.shortlist));
+      } catch (_) {}
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('opacity-0');
+      el.classList.add('opacity-100');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.remove('opacity-100');
+        el.classList.add('opacity-0');
+      }, 2400);
+    }
+
+    // Build next 7 calendar days (marking Fridays closed)
+    function buildDateOptions() {
+      const strip = document.getElementById('date-strip');
+      strip.innerHTML = '';
+      const today = new Date();
+      const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+      const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+      for (let i = 0; i < 7; i++) {
+        const d = new Date(today.getFullYear(), today.getMonth(), today.getDate() + i);
+        const isFriday = d.getDay() === 5;
+        const iso = d.toISOString().split('T')[0];
+        const label = `${days[d.getDay()]}, ${d.getDate()} ${months[d.getMonth()]}`;
+
+        if (!state.selectedDate && !isFriday) {
+          state.selectedDate = label;
+        }
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.disabled = isFriday;
+        btn.dataset.dateLabel = label;
+        btn.className = isFriday
+          ? 'p-2.5 border hairline bg-night/40 text-ash/45 cursor-not-allowed text-center'
+          : `date-slot-btn p-2.5 border text-center transition-colors ${
+              state.selectedDate === label
+                ? 'border-gold bg-gold/15 text-bone'
+                : 'hairline bg-cocoa/35 text-stone hover:border-gold/50'
+            }`;
+        btn.innerHTML = `
+          <div class="text-[10px] uppercase tracking-[0.14em] ${isFriday ? 'text-ash/40' : 'text-ash'}">${days[d.getDay()]}</div>
+          <div class="font-serif text-lg leading-tight my-0.5">${d.getDate()}</div>
+          <div class="text-[10px] ${isFriday ? 'text-red-300/60' : 'text-gold'}">${isFriday ? 'Closed' : months[d.getMonth()]}</div>
+        `;
+        if (!isFriday) {
+          btn.addEventListener('click', () => {
+            state.selectedDate = label;
+            buildDateOptions();
+            updateBookingSummary();
+          });
+        }
+        strip.appendChild(btn);
+      }
+      document.getElementById('selected-date-label').textContent = state.selectedDate;
+    }
+
+    function renderTimeSlots() {
+      const container = document.getElementById('time-slots');
+      container.innerHTML = '';
+      TIME_SLOTS.forEach((slot) => {
+        const active = state.selectedTime === slot;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = slot;
+        btn.className = `py-2.5 text-xs tracking-[0.12em] border transition-colors ${
+          active ? 'border-gold bg-gold text-night font-medium' : 'hairline bg-cocoa/35 text-stone hover:border-gold/50'
+        }`;
+        btn.addEventListener('click', () => {
+          state.selectedTime = slot;
+          renderTimeSlots();
+          updateBookingSummary();
+        });
+        container.appendChild(btn);
+      });
+    }
+
+    function getShortlistedObjects() {
+      return state.shortlist.map((id) => FABRICS.find((f) => f.id === id)).filter(Boolean);
+    }
+
+    function updateBookingSummary() {
+      const rawArea = document.getElementById('booking-area').value.split('(')[0].split(' — ')[0].trim();
+      const modeText = state.bookingMode === 'showroom'
+        ? 'Business Bay Showroom'
+        : `Home / Office · ${rawArea}`;
+      const garment = document.getElementById('booking-garment').value;
+      const items = getShortlistedObjects();
+
+      document.getElementById('sum-mode').textContent = modeText;
+      document.getElementById('sum-date').textContent = state.selectedDate || '—';
+      document.getElementById('sum-time').textContent = `${state.selectedTime} GST`;
+      document.getElementById('sum-garment').textContent = garment;
+      document.getElementById('sum-swatches').textContent = items.length
+        ? `${items.length} fabric${items.length > 1 ? 's' : ''} (${new Set(items.map((i) => i.mill)).size} mill${new Set(items.map((i) => i.mill)).size > 1 ? 's' : ''})`
+        : '0 selected';
+
+      const chipsEl = document.getElementById('booking-shortlist-chips');
+      if (!items.length) {
+        chipsEl.innerHTML = '<span class="text-ash">No fabrics shortlisted yet — browse below to pre-select Loro Piana, Zegna or Scabal swatch books.</span>';
+      } else {
+        chipsEl.innerHTML = items.map((f) => `
+          <span class="inline-flex items-center gap-2 px-2.5 py-1 bg-night border border-gold/50 text-bone text-xs">
+            <span>${f.name} <span class="text-gold">(${f.mill})</span></span>
+            <button type="button" data-remove-fabric="${f.id}" class="text-ash hover:text-bone ml-1" aria-label="Remove ${f.name}">×</button>
+          </span>
+        `).join('');
+        chipsEl.querySelectorAll('[data-remove-fabric]').forEach((btn) => {
+          btn.addEventListener('click', () => toggleShortlist(btn.dataset.removeFabric));
+        });
+      }
+
+      // Sync direct WhatsApp link with current booking state
+      const fabricListStr = items.length ? ` Shortlisted fabrics: ${items.map((i) => `${i.name} (${i.mill})`).join(', ')}.` : '';
+      const waMsg = `Hello, I'd like to book a ${modeText} fitting on ${state.selectedDate} at ${state.selectedTime} for ${garment}.${fabricListStr}`;
+      document.getElementById('direct-wa-booking-btn').href = `${WA_BASE}?text=${encodeURIComponent(waMsg)}`;
+    }
+
+    function setBookingMode(mode) {
+      state.bookingMode = mode;
+      document.querySelectorAll('.booking-mode-btn').forEach((btn) => {
+        const isSelected = btn.dataset.mode === mode;
+        btn.className = isSelected
+          ? 'booking-mode-btn text-left p-4 border border-gold bg-umber/30 transition-all'
+          : 'booking-mode-btn text-left p-4 border hairline bg-cocoa/30 hover:border-stone/40 transition-all';
+      });
+      document.getElementById('home-area-wrapper').classList.toggle('hidden', mode !== 'home');
+      updateBookingSummary();
+    }
+
+    function toggleShortlist(fabricId) {
+      const idx = state.shortlist.indexOf(fabricId);
+      const fab = FABRICS.find((f) => f.id === fabricId);
+      if (idx >= 0) {
+        state.shortlist.splice(idx, 1);
+        if (fab) showToast(`Removed ${fab.name} from Swatch Bag`);
+      } else {
+        state.shortlist.push(fabricId);
+        if (fab) showToast(`Added ${fab.name} (${fab.mill}) to Swatch Bag`);
+      }
+      persistShortlist();
+      renderFabrics();
+      renderDrawer();
+      updateBookingSummary();
+      const badge = document.getElementById('nav-swatch-count');
+      badge.classList.remove('badge-pop');
+      void badge.offsetWidth;
+      badge.classList.add('badge-pop');
+    }
+
+    function renderFabrics() {
+      const grid = document.getElementById('fabrics-grid');
+      const filtered = FABRICS.filter((f) => {
+        const sOk = state.seasonFilter === 'All' || f.season === state.seasonFilter;
+        const mOk = state.millFilter === 'All' || f.mill === state.millFilter;
+        return sOk && mOk;
+      });
+      document.getElementById('fabric-result-count').textContent = `${filtered.length} fabric${filtered.length === 1 ? '' : 's'}`;
+      document.getElementById('nav-swatch-count').textContent = String(state.shortlist.length);
+
+      if (!filtered.length) {
+        grid.innerHTML = `
+          <div class="col-span-full p-10 border hairline bg-cocoa/30 text-center">
+            <p class="font-serif text-xl text-bone mb-2">No featured fabrics match both filters.</p>
+            <p class="text-xs text-stone mb-4">Our Business Bay showroom holds 3,000+ additional cloths across every season and mill.</p>
+            <button type="button" id="reset-fabric-filters" class="px-5 py-2.5 border border-gold text-gold text-xs uppercase tracking-[0.16em]">Show All 12 Featured Fabrics</button>
+          </div>
+        `;
+        document.getElementById('reset-fabric-filters').addEventListener('click', () => {
+          state.seasonFilter = 'All';
+          state.millFilter = 'All';
+          document.getElementById('mill-filter').value = 'All';
+          updateSeasonButtons();
+          renderFabrics();
+        });
+        return;
+      }
+
+      grid.innerHTML = filtered.map((f) => {
+        const selected = state.shortlist.includes(f.id);
+        return `
+          <article class="luxury-card group bg-cocoa/35 border ${selected ? 'border-gold' : 'hairline'} flex flex-col justify-between overflow-hidden">
+            <div>
+              <div class="relative aspect-[4/3] overflow-hidden bg-night">
+                <img src="${f.img}" alt="${f.name} by ${f.mill}" loading="lazy" class="swatch-img w-full h-full object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 bg-night/80 backdrop-blur-sm border hairline text-[10px] tracking-[0.16em] uppercase text-stone">${f.season}</span>
+                ${selected ? '<span class="absolute top-3 right-3 px-2.5 py-1 bg-gold text-night text-[10px] font-medium tracking-[0.14em] uppercase">In Bag</span>' : ''}
+              </div>
+              <div class="p-5">
+                <p class="text-[11px] tracking-[0.18em] uppercase text-gold mb-1">${f.mill} · ${f.origin}</p>
+                <h3 class="font-serif text-xl text-bone mb-2">${f.name}</h3>
+                <p class="text-xs text-stone/80 leading-relaxed mb-4">${f.note}</p>
+                <div class="flex items-center justify-between text-[11px] text-ash pt-3 border-t hairline">
+                  <span>${f.composition}</span>
+                  <span>${f.weight}</span>
+                </div>
+              </div>
+            </div>
+            <div class="px-5 pb-5">
+              <button
+                type="button"
+                data-toggle-fabric="${f.id}"
+                class="w-full py-2.5 text-xs tracking-[0.16em] uppercase border transition-colors ${
+                  selected
+                    ? 'border-gold bg-gold text-night font-medium hover:bg-camel'
+                    : 'hairline bg-night/70 text-bone hover:border-gold hover:text-gold'
+                }"
+              >
+                ${selected ? '✓ Shortlisted for Visit' : '+ Add to Swatch Bag'}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('[data-toggle-fabric]').forEach((btn) => {
+        btn.addEventListener('click', () => toggleShortlist(btn.dataset.toggleFabric));
+      });
+    }
+
+    function updateSeasonButtons() {
+      document.querySelectorAll('.season-btn').forEach((btn) => {
+        const active = btn.dataset.season === state.seasonFilter;
+        btn.className = active
+          ? 'season-btn px-3.5 py-1.5 text-xs tracking-[0.12em] uppercase border border-gold bg-gold/15 text-gold'
+          : 'season-btn px-3.5 py-1.5 text-xs tracking-[0.12em] uppercase border hairline text-stone hover:border-gold/50';
+      });
+    }
+
+    function renderDrawer() {
+      const list = document.getElementById('drawer-items-list');
+      const items = getShortlistedObjects();
+      const uniqueMills = new Set(items.map((i) => i.mill)).size;
+      document.getElementById('drawer-mills-count').textContent = `${uniqueMills} mill${uniqueMills === 1 ? '' : 's'} (${items.length} cloth${items.length === 1 ? '' : 's'})`;
+
+      if (!items.length) {
+        list.innerHTML = `
+          <div class="text-center py-12 px-4">
+            <p class="font-serif text-xl text-bone mb-2">Your swatch bag is empty.</p>
+            <p class="text-xs text-ash leading-relaxed">Select fabrics from Loro Piana, Zegna, Scabal, or Drago so our tailor brings those exact mill books to your home or office fitting.</p>
+          </div>
+        `;
+        return;
+      }
+
+      list.innerHTML = items.map((f) => `
+        <div class="flex items-center gap-3.5 p-3 bg-cocoa/45 border hairline">
+          <img src="${f.img}" alt="${f.name}" class="w-16 h-16 object-cover shrink-0 border hairline" />
+          <div class="flex-1 min-w-0">
+            <p class="text-[10px] tracking-[0.16em] uppercase text-gold truncate">${f.mill}</p>
+            <p class="font-serif text-base text-bone truncate">${f.name}</p>
+            <p class="text-[11px] text-ash">${f.weight} · ${f.season}</p>
+          </div>
+          <button type="button" data-drawer-remove="${f.id}" class="w-7 h-7 inline-flex items-center justify-center border border-stone/30 bg-night/80 text-bone hover:border-gold hover:text-gold text-xs transition-colors shrink-0" aria-label="Remove ${f.name}">✕</button>
+        </div>
+      `).join('');
+
+      list.querySelectorAll('[data-drawer-remove]').forEach((btn) => {
+        btn.addEventListener('click', () => toggleShortlist(btn.dataset.drawerRemove));
+      });
+    }
+
+    function openDrawer() {
+      document.getElementById('swatch-drawer-backdrop').classList.remove('hidden');
+      document.getElementById('swatch-drawer').classList.remove('translate-x-full');
+    }
+
+    function closeDrawer() {
+      document.getElementById('swatch-drawer-backdrop').classList.add('hidden');
+      document.getElementById('swatch-drawer').classList.add('translate-x-full');
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById('catalog-grid');
+      const items = state.catalogFilter === 'All'
+        ? CATALOG
+        : CATALOG.filter((c) => c.category === state.catalogFilter);
+
+      grid.innerHTML = items.map((c) => `
+        <article class="luxury-card group relative overflow-hidden border hairline bg-cocoa/30 flex flex-col justify-between">
+          <div class="relative aspect-[4/5] overflow-hidden bg-night">
+            <img src="${c.img}" alt="${c.name}" loading="lazy" class="swatch-img w-full h-full object-cover object-top" />
+            <div class="absolute inset-0 card-gradient"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-6">
+              <p class="text-[10px] tracking-[0.2em] uppercase text-gold mb-1">${c.category} · ${c.tags}</p>
+              <h3 class="font-serif text-2xl text-bone mb-1.5">${c.name}</h3>
+              <p class="text-xs text-stone/85 leading-relaxed mb-4">${c.desc}</p>
+              <button
+                type="button"
+                data-book-garment="${c.garmentOpt}"
+                class="px-4 py-2 border border-gold/70 bg-night/70 hover:bg-gold hover:text-night text-[11px] tracking-[0.16em] uppercase text-gold transition-colors"
+              >
+                Book Fitting for This Piece
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+
+      grid.querySelectorAll('[data-book-garment]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.getElementById('booking-garment').value = btn.dataset.bookGarment;
+          updateBookingSummary();
+          document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+          showToast(`Selected ${btn.dataset.bookGarment} for fitting`);
+        });
+      });
+    }
+
+    function renderCraftSteps() {
+      const list = document.getElementById('craft-steps-list');
+      list.innerHTML = CRAFT_STEPS.map((s, idx) => {
+        const active = idx === state.activeCraft;
+        return `
+          <button
+            type="button"
+            data-craft-idx="${idx}"
+            class="w-full text-left p-4 border transition-all flex items-start gap-4 ${
+              active ? 'border-gold bg-umber/35' : 'hairline bg-night/40 hover:border-stone/40'
+            }"
+          >
+            <span class="font-serif text-xl ${active ? 'text-gold' : 'text-ash'} w-7 shrink-0">${s.roman}</span>
+            <div>
+              <p class="font-serif text-lg ${active ? 'text-bone' : 'text-stone'}">${s.title}</p>
+              <p class="text-xs text-ash mt-0.5">${s.desc}</p>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      const activeStep = CRAFT_STEPS[state.activeCraft];
+      const imgEl = document.getElementById('craft-active-img');
+      if (imgEl.dataset.loadedSrc !== activeStep.img) {
+        imgEl.style.opacity = '0.35';
+        imgEl.src = activeStep.img;
+        imgEl.dataset.loadedSrc = activeStep.img;
+        imgEl.onload = () => { imgEl.style.opacity = '1'; };
+        setTimeout(() => { imgEl.style.opacity = '1'; }, 280);
+      }
+      imgEl.alt = activeStep.title;
+      document.getElementById('craft-active-chapter').textContent = `Chapter ${activeStep.roman} / VI`;
+      document.getElementById('craft-active-title').textContent = activeStep.title;
+      document.getElementById('craft-active-desc').textContent = activeStep.desc;
+
+      list.querySelectorAll('[data-craft-idx]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.activeCraft = Number(btn.dataset.craftIdx);
+          renderCraftSteps();
+        });
+      });
+    }
+
+    // Event Listeners
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+    document.querySelectorAll('#mobile-menu a').forEach((a) => {
+      a.addEventListener('click', () => document.getElementById('mobile-menu').classList.add('hidden'));
+    });
+
+    document.querySelectorAll('.booking-mode-btn').forEach((btn) => {
+      btn.addEventListener('click', () => setBookingMode(btn.dataset.mode));
+    });
+    document.getElementById('booking-area').addEventListener('change', updateBookingSummary);
+    document.getElementById('booking-garment').addEventListener('change', updateBookingSummary);
+
+    document.getElementById('confirm-booking-btn').addEventListener('click', () => {
+      const name = document.getElementById('booking-name').value.trim();
+      const phone = document.getElementById('booking-phone').value.trim();
+      const errEl = document.getElementById('booking-error');
+      if (!name || !phone) {
+        errEl.textContent = 'Please enter your name and WhatsApp / phone number to confirm your fitting slot.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      errEl.classList.add('hidden');
+
+      const ref = `TBC-${Math.floor(1000 + Math.random() * 9000)}`;
+      const garment = document.getElementById('booking-garment').value;
+      const area = document.getElementById('booking-area').value;
+      const addr = document.getElementById('booking-address').value.trim();
+      const items = getShortlistedObjects();
+      const locStr = state.bookingMode === 'showroom'
+        ? 'Business Bay Showroom (Shop 4, Damac Majestine Tower)'
+        : `Home/Office Visit — ${area}${addr ? ` (${addr})` : ''}`;
+
+      const swatchStr = items.length
+        ? `Swatch books queued: ${items.map((i) => `${i.name} (${i.mill})`).join(', ')}.`
+        : 'Master tailor will bring signature Loro Piana, Zegna & Scabal selections.';
+
+      document.getElementById('conf-ref').textContent = ref;
+      document.getElementById('conf-details').textContent =
+        `${name}, your ${locStr} fitting for ${garment} is reserved for ${state.selectedDate} at ${state.selectedTime} GST. ${swatchStr}`;
+
+      const waText = `Ref ${ref} — Hi The Bespoke Corner, I've booked a ${locStr} fitting on ${state.selectedDate} at ${state.selectedTime} GST for ${garment}. Name: ${name}, Phone: ${phone}. ${swatchStr}`;
+      document.getElementById('conf-wa-link').href = `${WA_BASE}?text=${encodeURIComponent(waText)}`;
+
+      document.getElementById('booking-confirmed-card').classList.remove('hidden');
+      document.getElementById('booking-confirmed-card').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      showToast(`Fitting reserved (${ref})`);
+    });
+
+    document.getElementById('reset-booking-btn').addEventListener('click', () => {
+      document.getElementById('booking-confirmed-card').classList.add('hidden');
+    });
+
+    // Fabric Filters
+    document.querySelectorAll('.season-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.seasonFilter = btn.dataset.season;
+        updateSeasonButtons();
+        renderFabrics();
+      });
+    });
+    document.getElementById('mill-filter').addEventListener('change', (e) => {
+      state.millFilter = e.target.value;
+      renderFabrics();
+    });
+
+    // Swatch Drawer Controls
+    document.getElementById('open-swatch-drawer-btn').addEventListener('click', openDrawer);
+    document.getElementById('close-swatch-drawer-btn').addEventListener('click', closeDrawer);
+    document.getElementById('swatch-drawer-backdrop').addEventListener('click', closeDrawer);
+    document.getElementById('drawer-clear-btn').addEventListener('click', () => {
+      state.shortlist = [];
+      persistShortlist();
+      renderFabrics();
+      renderDrawer();
+      updateBookingSummary();
+      showToast('Swatch Bag cleared');
+    });
+    document.getElementById('drawer-book-home-btn').addEventListener('click', () => {
+      closeDrawer();
+      setBookingMode('home');
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      showToast('Swatches attached to Home/Office Visit');
+    });
+
+    // Funnel Tabs
+    document.querySelectorAll('.funnel-tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        document.querySelectorAll('.funnel-tab-btn').forEach((b) => {
+          const active = b.dataset.tab === target;
+          b.className = active
+            ? 'funnel-tab-btn px-5 py-2.5 text-xs tracking-[0.16em] uppercase bg-gold text-night font-medium transition-colors'
+            : 'funnel-tab-btn px-5 py-2.5 text-xs tracking-[0.16em] uppercase text-stone hover:text-bone transition-colors';
+        });
+        const corpPanel = document.getElementById('panel-corporate');
+        const wedPanel = document.getElementById('panel-wedding');
+        corpPanel.classList.toggle('hidden', target !== 'corporate');
+        wedPanel.classList.toggle('hidden', target !== 'wedding');
+        const activePanel = target === 'corporate' ? corpPanel : wedPanel;
+        activePanel.classList.remove('panel-animate');
+        void activePanel.offsetWidth;
+        activePanel.classList.add('panel-animate');
+      });
+    });
+
+    // Corporate Funnel Submit
+    document.getElementById('submit-corp-btn').addEventListener('click', () => {
+      const company = document.getElementById('corp-company').value.trim();
+      const contact = document.getElementById('corp-contact').value.trim();
+      const email = document.getElementById('corp-email').value.trim();
+      const errEl = document.getElementById('corp-error');
+      if (!company || !contact || !email) {
+        errEl.textContent = 'Please fill in your company name, contact name, and work email or phone.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      errEl.classList.add('hidden');
+
+      const size = document.getElementById('corp-size').value;
+      const garments = Array.from(document.querySelectorAll('.corp-garment:checked')).map((c) => c.value);
+      const opts = [];
+      if (document.getElementById('corp-onsite').checked) opts.push('On-site office measuring');
+      if (document.getElementById('corp-branding').checked) opts.push('Brand-matched linings/logo');
+      if (document.getElementById('corp-climate').checked) opts.push('Dubai-climate breathable wool');
+
+      const ref = `CORP-${Math.floor(1000 + Math.random() * 9000)}`;
+      const summary = `${company} (${size}) · Scope: ${garments.length ? garments.join(', ') : 'Corporate Tailoring'} · Options: ${opts.join(', ') || 'Standard'} · Contact: ${contact} (${email}).`;
+      document.getElementById('corp-ref').textContent = ref;
+      document.getElementById('corp-summary-text').textContent = summary;
+      document.getElementById('corp-wa-link').href = `${WA_BASE}?text=${encodeURIComponent(`Corporate Tailoring Enquiry (${ref}): ${summary}`)}`;
+      document.getElementById('corp-mailto-link').href = `mailto:contact@bespokecorner.ae?subject=${encodeURIComponent(`Corporate Tailoring Brief — ${company} (${ref})`)}&body=${encodeURIComponent(summary)}`;
+      document.getElementById('corp-result').classList.remove('hidden');
+      showToast('Corporate brief generated');
+    });
+
+    // Wedding Date Lead-Time Advisor
+    document.getElementById('wed-date').addEventListener('change', (e) => {
+      const hint = document.getElementById('wed-timeline-hint');
+      if (!e.target.value) return;
+      const target = new Date(e.target.value + 'T00:00:00');
+      const now = new Date();
+      const diffWeeks = Math.round((target - now) / (1000 * 60 * 60 * 24 * 7));
+      if (diffWeeks < 0) {
+        hint.innerHTML = '<span class="text-gold font-medium">Date Check:</span><span>Please choose an upcoming wedding date.</span>';
+      } else if (diffWeeks < 6) {
+        hint.innerHTML = `<span class="text-gold font-medium">Priority Express (${diffWeeks} wks away):</span><span>Standard bespoke takes 6–8 weeks. Book immediately on WhatsApp so our Business Bay atelier can confirm priority scheduling.</span>`;
+      } else {
+        const start = new Date(target.getTime() - 8 * 7 * 24 * 60 * 60 * 1000);
+        const startStr = start > now ? start.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : 'this week';
+        hint.innerHTML = `<span class="text-gold font-medium">Ideal Window (${diffWeeks} wks away):</span><span>Recommended first consultation by <strong>${startStr}</strong> to allow 2–3 unhurried fittings before your ceremony.</span>`;
+      }
+    });
+
+    // Wedding Funnel Submit
+    document.getElementById('submit-wed-btn').addEventListener('click', () => {
+      const wedDate = document.getElementById('wed-date').value;
+      const name = document.getElementById('wed-name').value.trim();
+      const phone = document.getElementById('wed-phone').value.trim();
+      const errEl = document.getElementById('wed-error');
+      if (!wedDate || !name || !phone) {
+        errEl.textContent = 'Please enter your wedding date, name, and WhatsApp number.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+      errEl.classList.add('hidden');
+
+      const tradition = document.getElementById('wed-tradition').value;
+      const party = document.getElementById('wed-party').value;
+      const outfits = Array.from(document.querySelectorAll('.wed-outfit:checked')).map((c) => c.value);
+      const matchBride = document.getElementById('wed-bride-match').checked ? 'Yes (bringing bride swatches)' : 'Not required';
+      const ref = `WED-${Math.floor(1000 + Math.random() * 9000)}`;
+      const summary = `${name} (${phone}) · Date: ${wedDate} · Style: ${tradition} · Party: ${party} · Outfits: ${outfits.length ? outfits.join(', ') : 'Groom Consultation'} · Bride Swatch Match: ${matchBride}.`;
+
+      document.getElementById('wed-ref').textContent = ref;
+      document.getElementById('wed-summary-text').textContent = summary;
+      document.getElementById('wed-wa-link').href = `${WA_BASE}?text=${encodeURIComponent(`Wedding Atelier Plan (${ref}): ${summary}`)}`;
+      document.getElementById('wed-result').classList.remove('hidden');
+      showToast('Wedding wardrobe brief generated');
+    });
+
+    // Catalog Filter Buttons
+    document.querySelectorAll('.cat-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.catalogFilter = btn.dataset.cat;
+        document.querySelectorAll('.cat-btn').forEach((b) => {
+          const active = b.dataset.cat === state.catalogFilter;
+          b.className = active
+            ? 'cat-btn px-4 py-2 text-xs tracking-[0.14em] uppercase border border-gold bg-gold/15 text-gold'
+            : 'cat-btn px-4 py-2 text-xs tracking-[0.14em] uppercase border hairline text-stone hover:border-gold/50';
+        });
+        renderCatalog();
+      });
+    });
+
+    // Scroll Progress Bar
+    function updateScrollProgress() {
+      const bar = document.getElementById('scroll-progress-bar');
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = maxScroll > 0 ? Math.min(100, Math.max(0, (window.scrollY / maxScroll) * 100)) : 0;
+      bar.style.width = `${pct}%`;
+    }
+    window.addEventListener('scroll', updateScrollProgress, { passive: true });
+
+    // Scroll-triggered luxury section reveals
+    function initScrollReveals() {
+      const targets = document.querySelectorAll('#booking > div, #fabrics > div, #funnels > div, #catalog > div, #craft > div, #reviews > div');
+      targets.forEach((el) => el.classList.add('reveal-item'));
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.06, rootMargin: '0px 0px -30px 0px' });
+        targets.forEach((el) => io.observe(el));
+      } else {
+        targets.forEach((el) => el.classList.add('is-visible'));
+      }
+      // Fail-safe ensure visibility for fast scroll / automated screenshots
+      setTimeout(() => {
+        targets.forEach((el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight * 1.15) el.classList.add('is-visible');
+        });
+      }, 350);
+    }
+
+    // Preload interactive tab & chapter images so switching feels instantaneous
+    function preloadInteractiveImages() {
+      const urls = [
+        'https://bespokecorner.ae/assets/img/groom.jpg',
+        ...CRAFT_STEPS.map((c) => c.img),
+      ];
+      urls.forEach((u) => {
+        const img = new Image();
+        img.src = u;
+      });
+    }
+
+    // Initial Render
+    buildDateOptions();
+    renderTimeSlots();
+    renderFabrics();
+    renderDrawer();
+    renderCatalog();
+    renderCraftSteps();
+    updateBookingSummary();
+    updateScrollProgress();
+    initScrollReveals();
+    preloadInteractiveImages();
+  </script>
+</body>
+</html>
